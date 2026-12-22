@@ -1,0 +1,15 @@
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\bin\Debug\net10.0\Quiz Game.exe
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\bin\Debug\net10.0\Quiz Game.deps.json
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\bin\Debug\net10.0\Quiz Game.runtimeconfig.json
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\bin\Debug\net10.0\Quiz Game.dll
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\bin\Debug\net10.0\Quiz Game.pdb
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\Quiz Game.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\Quiz Game.AssemblyInfoInputs.cache
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\Quiz Game.AssemblyInfo.cs
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\Quiz Game.csproj.CoreCompileInputs.cache
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\Quiz Game.dll
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\refint\Quiz Game.dll
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\Quiz Game.pdb
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\Quiz Game.genruntimeconfig.cache
+c:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\obj\Debug\net10.0\ref\Quiz Game.dll
+C:\Users\banks\OneDrive\Documents\CSharpProjects\CSharpProjects\QuizGame\Quiz Game\Quiz Game\bin\Debug\net10.0\questions.txt

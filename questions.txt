@@ -1,0 +1,10 @@
+Hardware|What does CPU stand for?|Central Processing Unit
+Hardware|What does RAM stand for?|Random Access Memory
+Hardware|Is RAM volatile or non-volatile?|Volatile
+Programming|Which keyword starts a counted loop in C#?|for
+Programming|What type of error stops a program while it runs?|Runtime
+Programming|What is the index of the first element of an array in C#?|0
+Data|How many bits are in a byte?|8
+Data|What is the binary for 5?|101
+Data|What is 1010 in binary as a denary number?|10
+Data|How many different values can 3 bits store?|8
